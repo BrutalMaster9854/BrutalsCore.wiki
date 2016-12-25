@@ -1,7 +1,8 @@
 To setup the command class -
-
+    
+    
     @CommandData(getName="", getDescription="", useTabExecutor=false)
-public class Example extends BrutalCommand {
+    public class Example extends BrutalCommand {
 
     @Override
     public boolean onCommand(CommandSender sender, Command cmd, String label, String[] args) {
