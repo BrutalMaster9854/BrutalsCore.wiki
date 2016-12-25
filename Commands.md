@@ -1,4 +1,5 @@
 To setup the command class -
+
     @CommandData(getName="", getDescription="", useTabExecutor=false)
 public class Example extends BrutalCommand {
 
