@@ -13,5 +13,6 @@ public class Example extends BrutalCommand {
     }
 }
 
-to register the command - 
+to register the command -
+ 
     BrutalCore.get().registerCommands(/** JavaPlugin instance */BrutalCore.get(), /** CommandExecutor instance */this);
